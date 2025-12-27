@@ -1,0 +1,63 @@
+Options +FollowSymLinks 
+RewriteEngine on 
+
+#Redirect non-www to www
+RewriteCond %{HTTP_HOST} ^a1webconsulting.com [NC] 
+RewriteRule ^(.*)$ http://www.a1webconsulting.com/$1 [L,R=301] 
+
+# legacy pages
+Redirect 301 /documents/46.html http://www.a1webconsulting.com/services/website-design/
+Redirect 302 /documents/61.html http://www.a1webconsulting.com/services/website-design/featured/gulf-coast-computers/
+# Redirect 302 /documents/* http://www.a1webconsulting.com/
+Redirect 301 /a1webstore/orderform.html http://www.a1webconsulting.com/e-commerce/
+Redirect 301 /a1webstore/* http://www.a1webconsulting.com/e-commerce/
+Redirect 301 /a1webstore http://www.a1webconsulting.com/e-commerce/
+
+# Permanent redirects
+Redirect 301 /services/corporate-identity http://www.a1webconsulting.com/corporate-identity/
+Redirect 301 /services/corporate-identity/ http://www.a1webconsulting.com/corporate-identity/
+Redirect 301 /services/internet-marketing http://www.a1webconsulting.com/internet-marketing/
+Redirect 301 /services/internet-marketing/ http://www.a1webconsulting.com/internet-marketing/
+Redirect 301 /services/search-engine-optimization http://www.a1webconsulting.com/search-engine-optimization/
+Redirect 301 /services/search-engine-optimization/ http://www.a1webconsulting.com/search-engine-optimization/
+Redirect 301 /services/web-development http://www.a1webconsulting.com/web-development/
+Redirect 301 /services/web-development/ http://www.a1webconsulting.com/web-development/
+Redirect 301 /services/web-hosting http://www.a1webconsulting.com/web-hosting/
+Redirect 301 /services/web-hosting/ http://www.a1webconsulting.com/web-hosting/
+Redirect 301 /services/web-site-design http://www.a1webconsulting.com/website-design/
+Redirect 301 /services/web-site-design/ http://www.a1webconsulting.com/website-design/
+Redirect 301 /services/website-hosting http://www.a1webconsulting.com/website-hosting/
+Redirect 301 /services/website-hosting/ http://www.a1webconsulting.com/website-hosting/
+Redirect 301 /services http://www.a1webconsulting.com/sitemap/
+Redirect 301 /services/ http://www.a1webconsulting.com/sitemap/
+
+# typos
+Redirect 301 /corporate-indentity/ http://www.a1webconsulting.com/corporate-identity/
+
+# redir to GOA1WEB http://www.a1webconsulting.com/services/website-design/featured/gulf-coast-computers/
+
+# send /blog to its subdomain
+Redirect 301 /blog http://blog.a1webconsulting.com/
+Redirect 301 /blog/* http://blog.a1webconsulting.com/
+
+
+#Errors
+ErrorDocument 404 /404.php
+ErrorDocument 400 /error.php
+ErrorDocument 401 /error.php
+ErrorDocument 403 /error.php
+ErrorDocument 405 /error.php
+ErrorDocument 406 /error.php
+ErrorDocument 409 /error.php
+ErrorDocument 413 /error.php
+ErrorDocument 414 /error.php
+ErrorDocument 500 /error.php
+ErrorDocument 501 /error.php
+
+AddHandler php5-script .php
+
+
+
+
+
+ 

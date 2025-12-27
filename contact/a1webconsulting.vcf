@@ -1,0 +1,12 @@
+BEGIN:VCARD
+ORG:A1 Web Consulting
+ADR;WORK:;;2604 Fallcreek Cir;Carrollton;TX;75006;United States of America
+LABEL;WORK;ENCODING=QUOTED-PRINTABLE:2604 Fallcreek Cir=0D=0ACarrollton, TX 75006=0D=0AUnited States of America
+TEL;WORK;VOICE:(877) 462-1932
+EMAIL;PREF;INTERNET:info@a1webconsulting.com
+URL:http://www.a1webconsulting.com
+UID:http://www.a1webconsulting.com/contact/a1webconsulting.vcf
+TZ:-0600
+REV:20090615T131523
+VERSION:2.1
+END:VCARD
