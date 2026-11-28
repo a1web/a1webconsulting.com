@@ -1,0 +1,5 @@
+# .gitleaksignore
+# Reviewed false positives (fingerprint per line). Never list a real credential here; rotate it instead.
+
+# includes/global.php:4 $site_key is a site identifier, not a credential (reviewed by Stan Carver II, 2026-11-28)
+5b504fc41908f05914b577210c362cd0990c9f86:includes/global.php:generic-api-key:4
